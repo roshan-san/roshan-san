@@ -4,7 +4,7 @@ AI & full-stack engineer. Chennai.
 
 **Products built**
 
-**[Engin](https://engin.in)**: a startup platform, built alone. 40k lines of TypeScript, 585 commits. Code private.<br>
+**[Engin](https://engin.in)**: startups hire through paid trials, then run weekly work cycles. Built alone. 40k lines of TypeScript, 585 commits. Code private.<br>
 **[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak. Raspberry Pi + Gemini Live.
 
 **Research experience**
