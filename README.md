@@ -30,4 +30,4 @@ I like building and shipping things in small, high-velocity teams.
 **Education**: B.E. Computer Science (AI), Sathyabama University, Chennai. Graduating 2027.
 
 Open to full-time roles, remote or relocating. Available now.<br>
-roshan.tsx@gmail.com · [LinkedIn](https://www.linkedin.com/in/roshan-s1k) · [Resume (PDF)](Roshan-Jeyaruban-R-resume.pdf)
+roshan.tsx@gmail.com · [LinkedIn](https://www.linkedin.com/in/roshan-s1k) · [Resume (PDF)](https://github.com/roshan-san/roshan-san/blob/main/Roshan-Jeyaruban-R-resume.pdf)
