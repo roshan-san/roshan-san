@@ -5,9 +5,9 @@ I like building and shipping things in small, high-velocity teams.
 
 **Products built**
 
-**[Engin](https://engin.in)**: startups hire through paid trials, then run weekly work cycles. Code private.
+**[Engin](https://engin.in)**: the fast lane for founders. Teams plan on Monday, ship all week and close on Friday. A public Momentum score shows what each team has built and how fast it keeps building, and founders hire by watching builders work on a real problem first. Code private.
 - I built it alone: 40k lines of TypeScript, 585 commits, 95 test files.
-- Hiring loop with 48-hour confirmations and no-show removal, a weekly Momentum score from a scheduled job, plan billing, batched email and web push. React 19, TanStack, Convex.
+- Weekly cycle with a board that locks between meetings and Google Calendar invites, a Momentum score from a scheduled job, hackathon hiring with 48-hour confirmations, plan billing, batched email and web push. React 19, TanStack, Convex.
 
 **[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak, for blind users. [Demo video](https://drive.google.com/file/d/1hjyLmLQ7yWKSJCTje1vCIpeBn7QkAOvE/view)
 - A Raspberry Pi Zero 2W streams camera frames and microphone audio to the Gemini Live API and speaks the answer back in real time.
@@ -20,10 +20,12 @@ I like building and shipping things in small, high-velocity teams.
 - Res-LSTM beats persistence by 21% and a plain LSTM by 9% (test RMSE). Paper under review at GCDI 2027.
 - PyTorch, Optuna, MLflow, on AWS EC2 set up with Terraform.
 
-**RL for process control**: research intern at the University of Nottingham Malaysia (Jul–Dec 2026).
-- I'm writing [TD3 from scratch](https://github.com/roshan-san/rl-td3-from-scratch), without RL libraries, to control a chemical reactor, and comparing it with PID over 5 seeds.
+**[rl-polymer-reactor-control](https://github.com/roshan-san/rl-polymer-reactor-control)**: research intern at the University of Nottingham Malaysia (Jul–Dec 2026).
+- A TD3 controller to hold a polymer's molecular weight at a setpoint, where the lab's linear MPC misses by 10–13%. Literature study and environment design done; code next.
 
-**Also**: Technical Lead of the AWS Cloud Club at Sathyabama. ML intern at Plugzmart (Flink and Spark on IoT energy-meter data).
+**[rl-td3-from-scratch](https://github.com/roshan-san/rl-td3-from-scratch)**: TD3 and hindsight experience replay written in PyTorch without RL libraries, on highway-env parking and highway driving. In progress.
+
+**Also**: ML intern at Plugzmart, an IIT Madras-incubated EV charging startup: IoT energy forecasting with Flink and Spark on AWS. Technical Lead of the AWS Cloud Club at Sathyabama.
 
 **Stack**: TypeScript, Python · React, Next.js, Convex · PyTorch, OpenAI SDK, Gymnasium, MLflow · AWS, Terraform, Docker
 
