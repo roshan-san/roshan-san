@@ -1,12 +1,12 @@
 ### Roshan
 
 Full-stack engineer, moving into LLM and RL engineering. Chennai.<br>
-I build products end to end: frontend, backend, deployment, and now the models.
+I build products end to end, and I care about LLMs in production, especially live, multimodal ones.
 
 **Products built**
 
 **[Engin](https://engin.in)**: startups hire through paid trials, then run weekly work cycles. Built alone. 40k lines of TypeScript, 585 commits. Code private.<br>
-**[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak. Raspberry Pi + Gemini Live.
+**[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak. Live multimodal AI (camera + voice) on a Raspberry Pi with Gemini Live.
 
 **LLM & RL work**
 
