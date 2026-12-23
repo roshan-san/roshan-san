@@ -9,7 +9,7 @@ I like building and shipping things in small, high-velocity teams.
 - I built it alone: 40k lines of TypeScript, 585 commits, 95 test files.
 - Hiring loop with 48-hour confirmations and no-show removal, a weekly Momentum score from a scheduled job, plan billing, batched email and web push. React 19, TanStack, Convex.
 
-**[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak, for blind users.
+**[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak, for blind users. [Demo video](https://drive.google.com/file/d/1hjyLmLQ7yWKSJCTje1vCIpeBn7QkAOvE/view)
 - A Raspberry Pi Zero 2W streams camera frames and microphone audio to the Gemini Live API and speaks the answer back in real time.
 - Async Python service that starts on boot and restarts after crashes. 3D-printed frame, 18650 battery.
 
@@ -25,5 +25,9 @@ I like building and shipping things in small, high-velocity teams.
 
 **Also**: Technical Lead of the AWS Cloud Club at Sathyabama. ML intern at Plugzmart (Flink and Spark on IoT energy-meter data).
 
+**Stack**: TypeScript, React, Convex · Python, PyTorch · Gemini Live API · AWS, Terraform
+
+**Education**: B.E. Computer Science (AI), Sathyabama University, Chennai. Graduating 2027.
+
 Open to full-time roles, remote or relocating. Available now.<br>
-roshan.tsx@gmail.com · [LinkedIn](https://www.linkedin.com/in/roshan-s1k)
+roshan.tsx@gmail.com · [LinkedIn](https://www.linkedin.com/in/roshan-s1k) · [Resume (PDF)](Roshan-Jeyaruban-R-resume.pdf)
