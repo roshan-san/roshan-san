@@ -5,12 +5,25 @@ I love engineering. My focus: live, multimodal LLMs in production.
 
 **Products built**
 
-**[Engin](https://engin.in)**: startups hire through paid trials, then run weekly work cycles. I built it alone: 40k lines of TypeScript, 585 commits. Code private.<br>
-**[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak. A Raspberry Pi streams camera and voice to Gemini Live.
+**[Engin](https://engin.in)**: startups hire through paid trials, then run weekly work cycles. Code private.
+- I built it alone: 40k lines of TypeScript, 585 commits, 95 test files.
+- Hiring loop with 48-hour confirmations and no-show removal, a weekly Momentum score from a scheduled job, plan billing, batched email and web push. React 19, TanStack, Convex.
+
+**[Ekospex](https://github.com/roshan-san/ekospex)**: glasses that see and speak, for blind users.
+- A Raspberry Pi Zero 2W streams camera frames and microphone audio to the Gemini Live API and speaks the answer back in real time.
+- Async Python service that starts on boot and restarts after crashes. 3D-printed frame, 18650 battery.
 
 **LLM & RL work**
 
-**RL for process control**: research intern at the University of Nottingham Malaysia (Jul–Dec 2026). I'm now writing TD3 from scratch to control a reactor, compared with PID.<br>
-**[residual-rnn-biogas](https://github.com/roshan-san/residual-rnn-biogas)**: Res-LSTM forecasting that beats the persistence baseline by 21% (test RMSE). Paper under review at GCDI 2027.
+**[residual-rnn-biogas](https://github.com/roshan-san/residual-rnn-biogas)**: 24-hour biogas forecasts from 11 months of minute-level plant data.
+- 9 models compared under one leakage-free protocol: 5 seeds, tuning on validation data only, Diebold–Mariano tests.
+- Res-LSTM beats persistence by 21% and a plain LSTM by 9% (test RMSE). Paper under review at GCDI 2027.
+- PyTorch, Optuna, MLflow, on AWS EC2 set up with Terraform.
 
+**RL for process control**: research intern at the University of Nottingham Malaysia (Jul–Dec 2026).
+- I'm writing TD3 from scratch, without RL libraries, to control a chemical reactor, and comparing it with PID over 5 seeds.
+
+**Also**: Technical Lead of the AWS Cloud Club at Sathyabama. ML intern at Plugzmart (Flink and Spark on IoT energy-meter data).
+
+Open to full-time roles, remote or relocating. Available now.<br>
 roshan.tsx@gmail.com · [LinkedIn](https://www.linkedin.com/in/roshan-s1k)
