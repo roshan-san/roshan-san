@@ -1,7 +1,7 @@
 ### Roshan
 
 Full-stack engineer, moving into LLM and RL engineering. Chennai.<br>
-I love engineering. My focus: live, multimodal LLMs in production.
+I love engineering and fast-paced teams. My focus: live, multimodal LLMs in production.
 
 **Products built**
 
