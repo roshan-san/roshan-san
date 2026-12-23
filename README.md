@@ -1,7 +1,7 @@
 ### Roshan
 
 Full-stack engineer, moving into LLM and RL engineering. Chennai.<br>
-I love engineering: building the whole thing, from the product to the model.
+I build products end to end: frontend, backend, deployment, and now the models.
 
 **Products built**
 
