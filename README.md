@@ -25,7 +25,7 @@ I like building and shipping things in small, high-velocity teams.
 
 **Also**: Technical Lead of the AWS Cloud Club at Sathyabama. ML intern at Plugzmart (Flink and Spark on IoT energy-meter data).
 
-**Stack**: TypeScript, React, Convex · Python, PyTorch, MLflow · OpenAI SDK · AWS, Terraform
+**Stack**: TypeScript, Python · React, Next.js, Convex · PyTorch, OpenAI SDK, Gymnasium, MLflow · AWS, Terraform, Docker
 
 **Education**: B.E. Computer Science (AI), Sathyabama University, Chennai. Graduating 2027.
 
