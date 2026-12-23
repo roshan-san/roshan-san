@@ -21,7 +21,7 @@ I like building and shipping things in small, high-velocity teams.
 - PyTorch, Optuna, MLflow, on AWS EC2 set up with Terraform.
 
 **RL for process control**: research intern at the University of Nottingham Malaysia (Jul–Dec 2026).
-- I'm writing TD3 from scratch, without RL libraries, to control a chemical reactor, and comparing it with PID over 5 seeds.
+- I'm writing [TD3 from scratch](https://github.com/roshan-san/rl-td3-from-scratch), without RL libraries, to control a chemical reactor, and comparing it with PID over 5 seeds.
 
 **Also**: Technical Lead of the AWS Cloud Club at Sathyabama. ML intern at Plugzmart (Flink and Spark on IoT energy-meter data).
 
