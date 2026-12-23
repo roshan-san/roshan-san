@@ -1,7 +1,7 @@
 ### Roshan
 
 Full-stack engineer, moving into LLM and RL engineering. Chennai.<br>
-I love engineering and fast-paced teams.
+I like building and shipping things in small, high-velocity teams.
 
 **Products built**
 
